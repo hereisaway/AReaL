@@ -100,9 +100,9 @@ rewards by setting `rollout.agent.prm.enabled: true` and configuring a scorer un
 `rollout.agent.prm.scorers`. The proxy assigns and validates the episode outcome before
 scoring process rewards.
 
-See
-[the efficiency configuration guide](../../../../docs/en/algorithms/rollout_efficiency.md)
-for single-cost examples, formulas, and translation of older efficiency settings.
+See the efficiency configuration guide for single-cost examples and the combined factor
+calculation. [English](../../rollout_efficiency.md) ·
+[中文](../../rollout_efficiency_zh.md)
 
 ## Recovery
 
